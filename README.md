@@ -84,7 +84,7 @@ npm run build
 ```
 
 ### Start the app
-
+From the project root:
 ```shell
 npm start
 ```
